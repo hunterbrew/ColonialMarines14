@@ -1,0 +1,1848 @@
+{
+  "Content.CMU/Resources/Textures/CMU14/Clothing/CIA/action.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-4.0",
+    "copyright": "Original RussianCM CIA NVG action, 2026.",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "off"
+      },
+      {
+        "name": "on"
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/Clothing/CIA/bccoat.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Adapted for RussianCM. Taken from cmss13 at https://github.com/cmss13-devs/cmss13/blob/master/icons/obj/items/clothing/suits/coats_robes.dmi, https://github.com/cmss13-devs/cmss13/blob/master/icons/mob/humans/onmob/clothing/suits/coats_robes.dmi (trench_grey.rsi)",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-OUTERCLOTHING",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/Clothing/CIA/bchat.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Adapted for RussianCM. Taken from cmss13 at https://github.com/cmss13-devs/cmss13/blob/05eaa3484b1a35aa759300bcfc8f0119f009daae/icons/mob/humans/onmob/head_1.dmi and https://github.com/cmss13-devs/cmss13/blob/master/icons/obj/items/clothing/cm_hats.dmi (cap_peaked_service.rsi)",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-HELMET",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/Clothing/CIA/binocular_nvg.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-4.0",
+    "copyright": "Original CIA SAD pixel art for RussianCM, 2026. Item icon adapted from Taken from CM-SS13 at https://github.com/cmss13-devs/cmss13/tree/master/icons/mob/humans/onmob/clothing/helmet_garb/goggles.dmi (nv_goggles.rsi); icon source license CC-BY-SA-3.0.",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "helmet",
+        "directions": 4
+      },
+      {
+        "name": "helmet-down",
+        "directions": 4
+      },
+      {
+        "name": "eye-glow",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/Clothing/CIA/blcoat.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Adapted for RussianCM. Taken from cmss13 at https://github.com/cmss13-devs/cmss13/blob/05eaa3484b1a35aa759300bcfc8f0119f009daae/icons/obj/items/clothing/cm_suits.dmi, https://github.com/cmss13-devs/cmss13/blob/05eaa3484b1a35aa759300bcfc8f0119f009daae/icons/mob/humans/onmob/suit_1.dmi (officer.rsi)",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-OUTERCLOTHING",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/Clothing/CIA/blhat.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Adapted for RussianCM. Taken from cmss13 at https://github.com/cmss13-devs/cmss13/blob/05eaa3484b1a35aa759300bcfc8f0119f009daae/icons/mob/humans/onmob/head_1.dmi and https://github.com/cmss13-devs/cmss13/blob/master/icons/obj/items/clothing/cm_hats.dmi (beret_tis.rsi)",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-HELMET",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/Clothing/CIA/bluesuit.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Adapted for RussianCM. Taken from cmss13 at https://github.com/cmss13-devs/cmss13/blob/05eaa3484b1a35aa759300bcfc8f0119f009daae/icons/obj/items/clothing/uniforms.dmi, https://github.com/cmss13-devs/cmss13/blob/05eaa3484b1a35aa759300bcfc8f0119f009daae/icons/mob/humans/onmob/uniform_0.dmi (bo.rsi)",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-INNERCLOTHING",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/Clothing/CIA/cap.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-4.0",
+    "copyright": "Original CIA SAD pixel art for RussianCM, 2026. Item icon adapted from Taken from cmss13 at https://github.com/cmss13-devs/cmss13/blob/06d35efb20e830eacc57d3c77fea047dadbcdee3/icons/mob/humans/onmob/head_1.dmi, https://github.com/cmss13-devs/cmss13/blob/a50253802b9d56391f7b857684e345119a207f43/icons/mob/humans/onmob/items_lefthand_0.dmi, https://github.com/cmss13-devs/cmss13/blob/a50253802b9d56391f7b857684e345119a207f43/icons/mob/humans/onmob/items_righthand_0.dmi, https://github.com/cmss13-devs/cmss13/blob/7d096e84864542952a2bb12487fd1327bd7e5bbb/icons/obj/items/clothing/cm_hats.dmi (jungle.rsi); icon source license CC-BY-SA-3.0.",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-HEAD",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/Clothing/CIA/carrier_desert.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-4.0",
+    "copyright": "Original CIA SAD pixel art for RussianCM, 2026. Item icon adapted from Taken from cmss13 at https://github.com/cmss13-devs/cmss13/blob/0d9b81c46821e42c833158568de66f86d14d6054/icons/mob/humans/onmob/suit_1.dmi, https://github.com/cmss13-devs/cmss13/blob/0d9b81c46821e42c833158568de66f86d14d6054/icons/obj/items/clothing/cm_suits.dmi, https://github.com/cmss13-devs/cmss13/blob/106c92cdf232ebc12c9d7a2feb23956c6755496f/icons/mob/humans/onmob/items_lefthand_0.dmi, https://github.com/cmss13-devs/cmss13/blob/106c92cdf232ebc12c9d7a2feb23956c6755496f/icons/mob/humans/onmob/items_righthand_0.dmi (vl.rsi); icon source license CC-BY-SA-3.0.",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-OUTERCLOTHING",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/Clothing/CIA/carrier_urban.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-4.0",
+    "copyright": "Original CIA SAD pixel art for RussianCM, 2026. Item icon adapted from Made by SharkSnake98 on GitHub (platecarrier_black.rsi); icon source license CC-BY-SA-4.0.",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-OUTERCLOTHING",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/Clothing/CIA/carrier_woodland.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-4.0",
+    "copyright": "Original CIA SAD pixel art for RussianCM, 2026. Item icon adapted from Taken from cmss13 at https://github.com/cmss13-devs/cmss13/blob/0d9b81c46821e42c833158568de66f86d14d6054/icons/mob/humans/onmob/suit_1.dmi, https://github.com/cmss13-devs/cmss13/blob/0d9b81c46821e42c833158568de66f86d14d6054/icons/obj/items/clothing/cm_suits.dmi, https://github.com/cmss13-devs/cmss13/blob/106c92cdf232ebc12c9d7a2feb23956c6755496f/icons/mob/humans/onmob/items_lefthand_0.dmi, https://github.com/cmss13-devs/cmss13/blob/106c92cdf232ebc12c9d7a2feb23956c6755496f/icons/mob/humans/onmob/items_righthand_0.dmi (vl.rsi); icon source license CC-BY-SA-3.0.",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-OUTERCLOTHING",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/Clothing/CIA/cccoat.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Adapted for RussianCM. Taken from cmss13 at https://github.com/cmss13-devs/cmss13/blob/f4f08bd6ff5ff67172d60f00f522c62726f2b432/icons/obj/items/clothing/suits.dmi, https://github.com/cmss13-devs/cmss13/blob/64d528e554abea15df13cd2cce4918e04e45fcf5/icons/mob/humans/onmob/suit_0.dmi (senior.rsi)",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-OUTERCLOTHING",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/Clothing/CIA/cchat.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Adapted for RussianCM. Taken from cmss13 at https://github.com/cmss13-devs/cmss13/blob/06d35efb20e830eacc57d3c77fea047dadbcdee3/icons/mob/humans/onmob/head_1.dmi, https://github.com/cmss13-devs/cmss13/blob/06d35efb20e830eacc57d3c77fea047dadbcdee3/icons/obj/items/clothing/cm_hats.dmi (cap_peaked_formal.rsi)",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-HELMET",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/Clothing/CIA/chest_rig.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-4.0",
+    "copyright": "Original CIA SAD pixel art for RussianCM, 2026. Item icon adapted from Taken from cmss13 at https://github.com/cmss13-devs/cmss13/blob/0d9b81c46821e42c833158568de66f86d14d6054/icons/obj/items/clothing/cm_suits.dmi, https://github.com/cmss13-devs/cmss13/blob/0d9b81c46821e42c833158568de66f86d14d6054/icons/mob/humans/onmob/suit_1.dmi, https://github.com/cmss13-devs/cmss13/blob/106c92cdf232ebc12c9d7a2feb23956c6755496f/icons/mob/humans/onmob/items_righthand_0.dmi, https://github.com/cmss13-devs/cmss13/blob/106c92cdf232ebc12c9d7a2feb23956c6755496f/icons/mob/humans/onmob/items_lefthand_0.dmi (vl_flak.rsi); icon source license CC-BY-SA-3.0.",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-OUTERCLOTHING",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/Clothing/CIA/classicclassiccoat.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "CM-SS13 contributors @ d48354349c1d64997086953744f04a842f0a09ee, original officer gear from icons/obj and icons/mob.",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-OUTERCLOTHING",
+        "directions": 4
+      },
+      {
+        "name": "icon-open"
+      },
+      {
+        "name": "open-equipped-OUTERCLOTHING",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/Clothing/CIA/classicclassichat.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "CM-SS13 contributors @ d48354349c1d64997086953744f04a842f0a09ee, original officer gear from icons/obj and icons/mob.",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-HELMET",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/Clothing/CIA/classicdesertcoat.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "CM-SS13 contributors @ d48354349c1d64997086953744f04a842f0a09ee, original officer gear from icons/obj and icons/mob.",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-OUTERCLOTHING",
+        "directions": 4
+      },
+      {
+        "name": "icon-open"
+      },
+      {
+        "name": "open-equipped-OUTERCLOTHING",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/Clothing/CIA/classicdeserthat.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "CM-SS13 contributors @ d48354349c1d64997086953744f04a842f0a09ee, original officer gear from icons/obj and icons/mob.",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-HELMET",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/Clothing/CIA/classicjunglecoat.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "CM-SS13 contributors @ d48354349c1d64997086953744f04a842f0a09ee, original officer gear from icons/obj and icons/mob.",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-OUTERCLOTHING",
+        "directions": 4
+      },
+      {
+        "name": "icon-open"
+      },
+      {
+        "name": "open-equipped-OUTERCLOTHING",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/Clothing/CIA/classicjunglehat.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "CM-SS13 contributors @ d48354349c1d64997086953744f04a842f0a09ee, original officer gear from icons/obj and icons/mob.",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-HELMET",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/Clothing/CIA/classicsnowcoat.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "CM-SS13 contributors @ d48354349c1d64997086953744f04a842f0a09ee, original officer gear from icons/obj and icons/mob.",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-OUTERCLOTHING",
+        "directions": 4
+      },
+      {
+        "name": "icon-open"
+      },
+      {
+        "name": "open-equipped-OUTERCLOTHING",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/Clothing/CIA/classicsnowhat.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "CM-SS13 contributors @ d48354349c1d64997086953744f04a842f0a09ee, original officer gear from icons/obj and icons/mob.",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-HELMET",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/Clothing/CIA/classicsuit.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "CM-SS13 contributors @ d48354349c1d64997086953744f04a842f0a09ee, original officer gear from icons/obj and icons/mob.",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-INNERCLOTHING",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/Clothing/CIA/classicurbancoat.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "CM-SS13 contributors @ d48354349c1d64997086953744f04a842f0a09ee, original officer gear from icons/obj and icons/mob.",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-OUTERCLOTHING",
+        "directions": 4
+      },
+      {
+        "name": "icon-open"
+      },
+      {
+        "name": "open-equipped-OUTERCLOTHING",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/Clothing/CIA/classicurbanhat.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "CM-SS13 contributors @ d48354349c1d64997086953744f04a842f0a09ee, original officer gear from icons/obj and icons/mob.",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-HELMET",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/Clothing/CIA/clcoat.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Adapted for RussianCM. Taken from cmss13 at https://github.com/cmss13-devs/cmss13/blob/f4f08bd6ff5ff67172d60f00f522c62726f2b432/icons/obj/items/clothing/suits.dmi, https://github.com/cmss13-devs/cmss13/blob/64d528e554abea15df13cd2cce4918e04e45fcf5/icons/mob/humans/onmob/suit_0.dmi (senior.rsi)",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-OUTERCLOTHING",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/Clothing/CIA/clhat.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Adapted for RussianCM. Taken from cmss13 at https://github.com/cmss13-devs/cmss13/blob/05eaa3484b1a35aa759300bcfc8f0119f009daae/icons/mob/humans/onmob/head_1.dmi and https://github.com/cmss13-devs/cmss13/blob/master/icons/obj/items/clothing/cm_hats.dmi (cap_peaked_service.rsi)",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-HELMET",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/Clothing/CIA/coin.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-4.0",
+    "copyright": "Original CIA SAD pixel art for RussianCM, 2026.",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/Clothing/CIA/darksatchel.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Adapted for RussianCM. Base satchel and secure overlay states taken from CMSS13 at https://github.com/cmss13-devs/cmss13/blob/c67c5213507a19e10e252ef2898d94354c0709bf/icons/obj/items/clothing/backpack/backpacks.dmi; equipped sprites taken from CMSS13 at https://github.com/cmss13-devs/cmss13/blob/c67c5213507a19e10e252ef2898d94354c0709bf/icons/mob/humans/onmob/back.dmi. (secure_command.rsi)",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-BACKPACK",
+        "directions": 4
+      },
+      {
+        "name": "open"
+      },
+      {
+        "name": "closed"
+      },
+      {
+        "name": "locked"
+      },
+      {
+        "name": "unlocked"
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/Clothing/CIA/darksuit.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Adapted for RussianCM. Taken from cmss13 at https://github.com/cmss13-devs/cmss13/blob/05eaa3484b1a35aa759300bcfc8f0119f009daae/icons/obj/items/clothing/uniforms.dmi, https://github.com/cmss13-devs/cmss13/blob/05eaa3484b1a35aa759300bcfc8f0119f009daae/icons/mob/humans/onmob/uniform_0.dmi (bo.rsi)",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-INNERCLOTHING",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/Clothing/CIA/dccoat.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Adapted for RussianCM. Taken from cmss13 at https://github.com/cmss13-devs/cmss13/blob/master/icons/obj/items/clothing/suits/coats_robes.dmi, https://github.com/cmss13-devs/cmss13/blob/master/icons/mob/humans/onmob/clothing/suits/coats_robes.dmi (trench_grey.rsi)",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-OUTERCLOTHING",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/Clothing/CIA/dchat.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Adapted for RussianCM. Taken from cmss13 at https://github.com/cmss13-devs/cmss13/blob/e0f06e0a3383e56331e9315b3aed1c8c2041ebd0/icons/obj/items/clothing/hats/formal_hats.dmi and https://github.com/cmss13-devs/cmss13/blob/e0f06e0a3383e56331e9315b3aed1c8c2041ebd0/icons/mob/humans/onmob/clothing/head/formal_hats.dmi (grey_fedora.rsi)",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-HELMET",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/Clothing/CIA/dcsuit.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Adapted for RussianCM. Taken from cmss13 at https://github.com/cmss13-devs/cmss13/blob/64d528e554abea15df13cd2cce4918e04e45fcf5/icons/mob/humans/onmob/uniform_0.dmi, https://github.com/cmss13-devs/cmss13/blob/81c7806eb705f3a6b43085056cef1be0055d8ed2/icons/obj/items/clothing/uniforms.dmi (corporate_black.rsi)",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-INNERCLOTHING",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/Clothing/CIA/desert_helmet.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-4.0",
+    "copyright": "Original CIA SAD pixel art for RussianCM, 2026. Item icon adapted from Taken from cmss13 at https://github.com/cmss13-devs/cmss13/blob/06d35efb20e830eacc57d3c77fea047dadbcdee3/icons/mob/humans/onmob/head_1.dmi, https://github.com/cmss13-devs/cmss13/blob/a50253802b9d56391f7b857684e345119a207f43/icons/mob/humans/onmob/items_lefthand_0.dmi, https://github.com/cmss13-devs/cmss13/blob/a50253802b9d56391f7b857684e345119a207f43/icons/mob/humans/onmob/items_righthand_0.dmi, https://github.com/cmss13-devs/cmss13/blob/7d096e84864542952a2bb12487fd1327bd7e5bbb/icons/obj/items/clothing/cm_hats.dmi (jungle.rsi); icon source license CC-BY-SA-3.0.",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-HEAD",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/Clothing/CIA/desert_scarf.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-4.0",
+    "copyright": "Original CIA SAD pixel art for RussianCM, 2026. Item icon adapted from Taken from CM-SS13 at https://github.com/cmss13-devs/cmss13/tree/master/icons/mob/humans/onmob/clothing/masks/balaclava.dmi, equipped-MASK species variants edited by noctyrnal, feroxi variants by Sigma Draconis (keffiyeh.rsi); icon source license CC-BY-SA-3.0.",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-MASK",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/Clothing/CIA/desert_uniform.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-4.0",
+    "copyright": "Original CIA SAD pixel art for RussianCM, 2026. Item icon adapted from Taken from cmss13 at https://github.com/cmss13-devs/cmss13/blob/8d2ee2746ce1b8aa5a876266951a8d9f92499aff/icons/mob/humans/onmob/uniform_0.dmi, https://github.com/cmss13-devs/cmss13/blob/a50253802b9d56391f7b857684e345119a207f43/icons/mob/humans/onmob/items_lefthand_0.dmi, https://github.com/cmss13-devs/cmss13/blob/a50253802b9d56391f7b857684e345119a207f43/icons/mob/humans/onmob/items_righthand_0.dmi, https://github.com/cmss13-devs/cmss13/blob/06d35efb20e830eacc57d3c77fea047dadbcdee3/icons/obj/items/clothing/uniforms.dmi (jungle.rsi); icon source license CC-BY-SA-3.0.",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-INNERCLOTHING",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/Clothing/CIA/dlcoat.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Adapted for RussianCM. Taken from cmss13 at https://github.com/cmss13-devs/cmss13/blob/master/icons/obj/items/clothing/suits/coats_robes.dmi, https://github.com/cmss13-devs/cmss13/blob/master/icons/mob/humans/onmob/clothing/suits/coats_robes.dmi (trench_grey.rsi)",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-OUTERCLOTHING",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/Clothing/CIA/dlhat.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Adapted for RussianCM. Taken from cmss13 at https://github.com/cmss13-devs/cmss13/blob/e0f06e0a3383e56331e9315b3aed1c8c2041ebd0/icons/obj/items/clothing/hats/formal_hats.dmi and https://github.com/cmss13-devs/cmss13/blob/e0f06e0a3383e56331e9315b3aed1c8c2041ebd0/icons/mob/humans/onmob/clothing/head/formal_hats.dmi (grey_fedora.rsi)",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-HELMET",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/Clothing/CIA/dlsuit.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Adapted for RussianCM. Taken from cmss13 at https://github.com/cmss13-devs/cmss13/blob/64d528e554abea15df13cd2cce4918e04e45fcf5/icons/mob/humans/onmob/uniform_0.dmi, https://github.com/cmss13-devs/cmss13/blob/81c7806eb705f3a6b43085056cef1be0055d8ed2/icons/obj/items/clothing/uniforms.dmi (corporate_black.rsi)",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-INNERCLOTHING",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/Clothing/CIA/eccoat.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Adapted for RussianCM. Taken from cmss13 at https://github.com/cmss13-devs/cmss13/blob/09583166e0082a417aef46dbb280675fa93a81e8/icons/obj/items/clothing/suits/suits_by_faction/WY.dmi, https://github.com/cmss13-devs/cmss13/blob/09583166e0082a417aef46dbb280675fa93a81e8/icons/mob/humans/onmob/clothing/suits/suits_by_faction/WY.dmi (liaison.rsi)",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-OUTERCLOTHING",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/Clothing/CIA/echat.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Adapted for RussianCM. Taken from cmss13 at https://github.com/cmss13-devs/cmss13/blob/05eaa3484b1a35aa759300bcfc8f0119f009daae/icons/mob/humans/onmob/head_1.dmi and https://github.com/cmss13-devs/cmss13/blob/master/icons/obj/items/clothing/cm_hats.dmi (cap_peaked_service.rsi)",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-HELMET",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/Clothing/CIA/elcoat.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Adapted for RussianCM. Taken from cmss13 at https://github.com/cmss13-devs/cmss13/blob/b6f4841b5768599c0fcf58a21fd88536a9959c2c/icons/mob/humans/onmob/clothing/suits/coats_robes.dmi, https://github.com/cmss13-devs/cmss13/blob/b6f4841b5768599c0fcf58a21fd88536a9959c2c/icons/obj/items/clothing/suits/coats_robes.dmi (navy.rsi)",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-OUTERCLOTHING",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/Clothing/CIA/elhat.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Adapted for RussianCM. Taken from cmss13 at https://github.com/cmss13-devs/cmss13/blob/06d35efb20e830eacc57d3c77fea047dadbcdee3/icons/obj/items/clothing/cm_hats.dmi, https://github.com/cmss13-devs/cmss13/blob/06d35efb20e830eacc57d3c77fea047dadbcdee3/icons/mob/humans/onmob/head_1.dmi (beanie.rsi)",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-HELMET",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/Clothing/CIA/fchat.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Adapted for RussianCM. Taken from cmss13 at https://github.com/cmss13-devs/cmss13/blob/06d35efb20e830eacc57d3c77fea047dadbcdee3/icons/mob/humans/onmob/head_1.dmi, https://github.com/cmss13-devs/cmss13/blob/06d35efb20e830eacc57d3c77fea047dadbcdee3/icons/obj/items/clothing/cm_hats.dmi (cap_peaked_formal.rsi)",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-HELMET",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/Clothing/CIA/fcsuit.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Adapted for RussianCM. Taken from cmss13 at https://github.com/cmss13-devs/cmss13/blob/05eaa3484b1a35aa759300bcfc8f0119f009daae/icons/obj/items/clothing/uniforms.dmi, https://github.com/cmss13-devs/cmss13/blob/05eaa3484b1a35aa759300bcfc8f0119f009daae/icons/mob/humans/onmob/uniform_0.dmi (service.rsi); Taken from cmss13 at https://github.com/cmss13-devs/cmss13/blob/64d528e554abea15df13cd2cce4918e04e45fcf5/icons/mob/humans/onmob/uniform_0.dmi, https://github.com/cmss13-devs/cmss13/blob/81c7806eb705f3a6b43085056cef1be0055d8ed2/icons/obj/items/clothing/uniforms.dmi (corporate_black.rsi)",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-INNERCLOTHING",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/Clothing/CIA/field_uniform.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-4.0",
+    "copyright": "Original CIA SAD pixel art for RussianCM, 2026. Item icon adapted from Taken from cmss13 at https://github.com/cmss13-devs/cmss13/blob/64d528e554abea15df13cd2cce4918e04e45fcf5/icons/mob/humans/onmob/uniform_0.dmi, https://github.com/cmss13-devs/cmss13/blob/81c7806eb705f3a6b43085056cef1be0055d8ed2/icons/obj/items/clothing/uniforms.dmi (corporate_field.rsi); icon source license CC-BY-SA-3.0.",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-INNERCLOTHING",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/Clothing/CIA/flhat.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Adapted for RussianCM. Taken from cmss13 at https://github.com/cmss13-devs/cmss13/tree/a8401b6a1cefcca4fe9998a449628288a0d96461/icons/mob/humans/onmob/clothing/head/hats_by_map, https://github.com/cmss13-devs/cmss13/tree/4bc91b628b8bd4d7cea76d0be2f7f611b464b0ed/icons/obj/items/clothing/hats/hats_by_map (jungle.rsi)",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-HELMET",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/Clothing/CIA/flsuit.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Adapted for RussianCM. Taken from cmss13 at https://github.com/cmss13-devs/cmss13/blob/05eaa3484b1a35aa759300bcfc8f0119f009daae/icons/obj/items/clothing/uniforms.dmi, https://github.com/cmss13-devs/cmss13/blob/05eaa3484b1a35aa759300bcfc8f0119f009daae/icons/mob/humans/onmob/uniform_0.dmi (service.rsi); Taken from cmss13 at https://github.com/cmss13-devs/cmss13/blob/64d528e554abea15df13cd2cce4918e04e45fcf5/icons/mob/humans/onmob/uniform_0.dmi, https://github.com/cmss13-devs/cmss13/blob/81c7806eb705f3a6b43085056cef1be0055d8ed2/icons/obj/items/clothing/uniforms.dmi (corporate_black.rsi)",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-INNERCLOTHING",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/Clothing/CIA/gccoat.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Adapted for RussianCM. Taken from cmss13 at https://github.com/cmss13-devs/cmss13/blob/0525b5ada7da1afcd9b260e76d5fea01500d9c8d/icons/mob/humans/onmob/clothing/suits/windbreakers.dmi, https://github.com/cmss13-devs/cmss13/blob/0525b5ada7da1afcd9b260e76d5fea01500d9c8d/icons/obj/items/clothing/suits/windbreakers.dmi (windbreaker_grey.rsi); Taken from cmss13 at https://github.com/cmss13-devs/cmss13/blob/eb675ffc9c92f3453d9451130b81ee77dc011d0c/icons/obj/items/clothing/suits.dmi, https://github.com/cmss13-devs/cmss13/blob/06d35efb20e830eacc57d3c77fea047dadbcdee3/icons/mob/humans/onmob/suit_1.dmi (vest.rsi)",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-OUTERCLOTHING",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/Clothing/CIA/gchat.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Adapted for RussianCM. Taken from cmss13 at https://github.com/cmss13-devs/cmss13/blob/06d35efb20e830eacc57d3c77fea047dadbcdee3/icons/mob/humans/onmob/head_1.dmi, https://github.com/cmss13-devs/cmss13/blob/a50253802b9d56391f7b857684e345119a207f43/icons/mob/humans/onmob/items_lefthand_0.dmi, https://github.com/cmss13-devs/cmss13/blob/a50253802b9d56391f7b857684e345119a207f43/icons/mob/humans/onmob/items_righthand_0.dmi, https://github.com/cmss13-devs/cmss13/blob/7d096e84864542952a2bb12487fd1327bd7e5bbb/icons/obj/items/clothing/cm_hats.dmi (jungle.rsi)",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-HELMET",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/Clothing/CIA/glcoat.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Adapted for RussianCM. Taken from cmss13 at https://github.com/cmss13-devs/cmss13/blob/0525b5ada7da1afcd9b260e76d5fea01500d9c8d/icons/mob/humans/onmob/clothing/suits/windbreakers.dmi, https://github.com/cmss13-devs/cmss13/blob/0525b5ada7da1afcd9b260e76d5fea01500d9c8d/icons/obj/items/clothing/suits/windbreakers.dmi (windbreaker_grey.rsi); Taken from cmss13 at https://github.com/cmss13-devs/cmss13/blob/eb675ffc9c92f3453d9451130b81ee77dc011d0c/icons/obj/items/clothing/suits.dmi, https://github.com/cmss13-devs/cmss13/blob/06d35efb20e830eacc57d3c77fea047dadbcdee3/icons/mob/humans/onmob/suit_1.dmi (vest.rsi)",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-OUTERCLOTHING",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/Clothing/CIA/glhat.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Adapted for RussianCM. Taken from cmss13 at https://github.com/cmss13-devs/cmss13/blob/06d35efb20e830eacc57d3c77fea047dadbcdee3/icons/mob/humans/onmob/head_1.dmi, https://github.com/cmss13-devs/cmss13/blob/a50253802b9d56391f7b857684e345119a207f43/icons/mob/humans/onmob/items_lefthand_0.dmi, https://github.com/cmss13-devs/cmss13/blob/a50253802b9d56391f7b857684e345119a207f43/icons/mob/humans/onmob/items_righthand_0.dmi, https://github.com/cmss13-devs/cmss13/blob/7d096e84864542952a2bb12487fd1327bd7e5bbb/icons/obj/items/clothing/cm_hats.dmi (jungle.rsi)",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-HELMET",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/Clothing/CIA/headset.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-4.0",
+    "copyright": "Original CIA SAD pixel art for RussianCM, 2026. Item icon adapted from Taken from cmss13 at https://github.com/cmss13-devs/cmss13/blob/a767d448e1a73e7f96dea6bebc07deee8d54bdc2/icons/obj/items/radio.dmi and https://github.com/cmss13-devs/cmss13/blob/05eaa3484b1a35aa759300bcfc8f0119f009daae/icons/mob/humans/onmob/head_1.dmi (headsets.rsi); icon source license CC-BY-SA-3.0.",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-EARS",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/Clothing/CIA/helmet.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-4.0",
+    "copyright": "Original CIA SAD pixel art for RussianCM, 2026. Item icon adapted from Taken from cmss13 at https://github.com/cmss13-devs/cmss13/blob/06d35efb20e830eacc57d3c77fea047dadbcdee3/icons/mob/humans/onmob/head_1.dmi, https://github.com/cmss13-devs/cmss13/blob/a50253802b9d56391f7b857684e345119a207f43/icons/mob/humans/onmob/items_lefthand_0.dmi, https://github.com/cmss13-devs/cmss13/blob/a50253802b9d56391f7b857684e345119a207f43/icons/mob/humans/onmob/items_righthand_0.dmi, https://github.com/cmss13-devs/cmss13/blob/7d096e84864542952a2bb12487fd1327bd7e5bbb/icons/obj/items/clothing/cm_hats.dmi (jungle.rsi); icon source license CC-BY-SA-3.0.",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-HEAD",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/Clothing/CIA/jobs.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "CM-SS13 contributors, icons/mob/hud/factions/marine.dmi @ d48354349c1d64997086953744f04a842f0a09ee. SAD insignia adapted from the matching CIA HUD frames.",
+    "size": {
+      "x": 16,
+      "y": 16
+    },
+    "states": [
+      {
+        "name": "cialo"
+      },
+      {
+        "name": "uacqs"
+      },
+      {
+        "name": "uacqs_com"
+      },
+      {
+        "name": "uacqs_sec"
+      },
+      {
+        "name": "sad"
+      },
+      {
+        "name": "captain"
+      },
+      {
+        "name": "sadlead"
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/Clothing/CIA/pk9r.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "CM-SS13 contributors, https://github.com/cmss13-devs/cmss13/blob/d48354349c1d64997086953744f04a842f0a09ee/icons/obj/items/weapons/guns/guns_by_faction/event.dmi; extracted and cropped to 32px.",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "base"
+      },
+      {
+        "name": "bolt-open"
+      },
+      {
+        "name": "mag-0"
+      },
+      {
+        "name": "icon"
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/Clothing/CIA/pk9r_mag.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "CM-SS13 contributors, https://github.com/cmss13-devs/cmss13/blob/d48354349c1d64997086953744f04a842f0a09ee/icons/obj/items/weapons/guns/ammo_by_faction/event.dmi; extracted and cropped to 32px.",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "base"
+      },
+      {
+        "name": "mag-1"
+      },
+      {
+        "name": "mag-0"
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/Clothing/CIA/plate.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "CM-SS13 contributors, https://github.com/cmss13-devs/cmss13/blob/d48354349c1d64997086953744f04a842f0a09ee/icons/obj/items/ceramic_plates.dmi; extracted and cropped to 32px.",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "damaged"
+      },
+      {
+        "name": "broken"
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/Clothing/CIA/shemagh.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-4.0",
+    "copyright": "Original CIA SAD pixel art for RussianCM, 2026. Item icon adapted from Taken from CM-SS13 at https://github.com/cmss13-devs/cmss13/tree/master/icons/mob/humans/onmob/clothing/masks/balaclava.dmi, equipped-MASK species variants edited by noctyrnal, feroxi variants by Sigma Draconis (keffiyeh.rsi); icon source license CC-BY-SA-3.0.",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-MASK",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/Clothing/CIA/travelsuit.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Adapted for RussianCM. Taken from cmss13 at https://github.com/cmss13-devs/cmss13/blob/64d528e554abea15df13cd2cce4918e04e45fcf5/icons/mob/humans/onmob/uniform_0.dmi, https://github.com/cmss13-devs/cmss13/blob/81c7806eb705f3a6b43085056cef1be0055d8ed2/icons/obj/items/clothing/uniforms.dmi (corporate_field.rsi)",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-INNERCLOTHING",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/Clothing/CIA/urban_helmet.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-4.0",
+    "copyright": "Original CIA SAD pixel art for RussianCM, 2026. Item icon adapted from Taken from cmss13 at https://github.com/cmss13-devs/cmss13/blob/06d35efb20e830eacc57d3c77fea047dadbcdee3/icons/mob/humans/onmob/head_1.dmi, https://github.com/cmss13-devs/cmss13/blob/a50253802b9d56391f7b857684e345119a207f43/icons/mob/humans/onmob/items_lefthand_0.dmi, https://github.com/cmss13-devs/cmss13/blob/a50253802b9d56391f7b857684e345119a207f43/icons/mob/humans/onmob/items_righthand_0.dmi, https://github.com/cmss13-devs/cmss13/blob/7d096e84864542952a2bb12487fd1327bd7e5bbb/icons/obj/items/clothing/cm_hats.dmi (jungle.rsi); icon source license CC-BY-SA-3.0.",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-HEAD",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/Clothing/CIA/urban_scarf.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-4.0",
+    "copyright": "Original CIA SAD pixel art for RussianCM, 2026. Item icon adapted from Taken from CM-SS13 at https://github.com/cmss13-devs/cmss13/blob/master/icons/mob/humans/onmob/mask.dmi, equipped-MASK-reptilian modified by DangerRevolution on github, equipped-MASK-avali modified by DasIrrlicht, equipped-MASK-vulpkanin modified by PolarTundraa, equipped-MASK-rodentia modified from equipped-MASK-reptilian by paige404, feroxi versions modified from base by Sigma Draconis (coif.rsi); icon source license CC-BY-SA-3.0.",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-MASK",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/Clothing/CIA/urban_uniform.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-4.0",
+    "copyright": "Original CIA SAD pixel art for RussianCM, 2026. Item icon adapted from Taken from cmss13 at https://github.com/cmss13-devs/cmss13/blob/8d2ee2746ce1b8aa5a876266951a8d9f92499aff/icons/mob/humans/onmob/uniform_0.dmi, https://github.com/cmss13-devs/cmss13/blob/a50253802b9d56391f7b857684e345119a207f43/icons/mob/humans/onmob/items_lefthand_0.dmi, https://github.com/cmss13-devs/cmss13/blob/a50253802b9d56391f7b857684e345119a207f43/icons/mob/humans/onmob/items_righthand_0.dmi, https://github.com/cmss13-devs/cmss13/blob/06d35efb20e830eacc57d3c77fea047dadbcdee3/icons/obj/items/clothing/uniforms.dmi (jungle.rsi); icon source license CC-BY-SA-3.0.",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-INNERCLOTHING",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/Clothing/CIA/wintersuit.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Adapted for RussianCM. Taken from cmss13 at https://github.com/cmss13-devs/cmss13/blob/64d528e554abea15df13cd2cce4918e04e45fcf5/icons/mob/humans/onmob/uniform_0.dmi, https://github.com/cmss13-devs/cmss13/blob/81c7806eb705f3a6b43085056cef1be0055d8ed2/icons/obj/items/clothing/uniforms.dmi (corporate_black.rsi)",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-INNERCLOTHING",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/Clothing/CIA/woodland_scarf.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-4.0",
+    "copyright": "Original CIA SAD pixel art for RussianCM, 2026. Item icon adapted from Taken from CM-SS13 at https://github.com/cmss13-devs/cmss13/tree/master/icons/mob/humans/onmob/clothing/masks/scarves.dmi (tan.rsi); icon source license CC-BY-SA-3.0.",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-MASK",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/Clothing/CIA/woodland_uniform.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-4.0",
+    "copyright": "Original CIA SAD pixel art for RussianCM, 2026. Item icon adapted from Taken from cmss13 at https://github.com/cmss13-devs/cmss13/blob/8d2ee2746ce1b8aa5a876266951a8d9f92499aff/icons/mob/humans/onmob/uniform_0.dmi, https://github.com/cmss13-devs/cmss13/blob/a50253802b9d56391f7b857684e345119a207f43/icons/mob/humans/onmob/items_lefthand_0.dmi, https://github.com/cmss13-devs/cmss13/blob/a50253802b9d56391f7b857684e345119a207f43/icons/mob/humans/onmob/items_righthand_0.dmi, https://github.com/cmss13-devs/cmss13/blob/06d35efb20e830eacc57d3c77fea047dadbcdee3/icons/obj/items/clothing/uniforms.dmi (jungle.rsi); icon source license CC-BY-SA-3.0.",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-INNERCLOTHING",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/USSS/active.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Original pixel art for the USSS collection, 2026. Created with OpenAI. Revised for RussianCM.",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-EARS",
+        "directions": 4
+      },
+      {
+        "name": "inhand-left",
+        "directions": 4
+      },
+      {
+        "name": "inhand-right",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/USSS/assault.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Original pixel art for the USSS collection, 2026. Created with OpenAI. Revised for RussianCM. Fitted variant adapted from tsepa_police_vest.rsi in RussianCM. Taken from cmss13 at https://github.com/cmss13-devs/cmss13/blob/41b3798435ee57263bb67fa694ea944d6698c062/icons/mob/humans/onmob/clothing/suits/suits_by_faction/TWE.dmi, https://github.com/cmss13-devs/cmss13/blob/41b3798435ee57263bb67fa694ea944d6698c062/icons/obj/items/clothing/suits/suits_by_faction/TWE.dmi CAT variant adapted from RussianCM MARSOC. Taken from cmss13 at https://github.com/cmss13-devs/cmss13/blob/06d35efb20e830eacc57d3c77fea047dadbcdee3/icons/obj/items/clothing/cm_suits.dmi, https://github.com/cmss13-devs/cmss13/blob/06d35efb20e830eacc57d3c77fea047dadbcdee3/icons/mob/humans/onmob/suit_1.dmi",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-OUTERCLOTHING",
+        "directions": 4
+      },
+      {
+        "name": "inhand-left",
+        "directions": 4
+      },
+      {
+        "name": "inhand-right",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/USSS/badge.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Original pixel art for the USSS collection, 2026. Created with OpenAI. Revised for RussianCM.",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-BELT",
+        "directions": 4
+      },
+      {
+        "name": "inhand-left",
+        "directions": 4
+      },
+      {
+        "name": "inhand-right",
+        "directions": 4
+      },
+      {
+        "name": "half"
+      },
+      {
+        "name": "full"
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/USSS/boom.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Original pixel art for the USSS collection, 2026. Created with OpenAI. Revised for RussianCM.",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-EARS",
+        "directions": 4
+      },
+      {
+        "name": "inhand-left",
+        "directions": 4
+      },
+      {
+        "name": "inhand-right",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/USSS/cap.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Original pixel art for the USSS collection, 2026. Created with OpenAI. Revised for RussianCM.",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-HELMET",
+        "directions": 4
+      },
+      {
+        "name": "inhand-left",
+        "directions": 4
+      },
+      {
+        "name": "inhand-right",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/USSS/classic.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Original pixel art for the USSS collection, 2026. Created with OpenAI. Revised for RussianCM.",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-INNERCLOTHING",
+        "directions": 4
+      },
+      {
+        "name": "inhand-left",
+        "directions": 4
+      },
+      {
+        "name": "inhand-right",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/USSS/coil.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Original pixel art for the USSS collection, 2026. Created with OpenAI. Revised for RussianCM.",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-EARS",
+        "directions": 4
+      },
+      {
+        "name": "inhand-left",
+        "directions": 4
+      },
+      {
+        "name": "inhand-right",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/USSS/combat.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Original pixel art for the USSS collection, 2026. Created with OpenAI. Revised for RussianCM. CAT variant adapted from RussianCM MARSOC. Taken from cmss13 at https://github.com/cmss13-devs/cmss13/blob/06d35efb20e830eacc57d3c77fea047dadbcdee3/icons/obj/items/clothing/uniforms.dmi, https://github.com/cmss13-devs/cmss13/blob/06d35efb20e830eacc57d3c77fea047dadbcdee3/icons/mob/humans/onmob/uniform_0.dmi",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-INNERCLOTHING",
+        "directions": 4
+      },
+      {
+        "name": "inhand-left",
+        "directions": 4
+      },
+      {
+        "name": "inhand-right",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/USSS/combat_khaki.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Original pixel art for the USSS collection, 2026. Created with OpenAI. Revised for RussianCM. CAT variant adapted from RussianCM MARSOC. Taken from cmss13 at https://github.com/cmss13-devs/cmss13/blob/06d35efb20e830eacc57d3c77fea047dadbcdee3/icons/obj/items/clothing/uniforms.dmi, https://github.com/cmss13-devs/cmss13/blob/06d35efb20e830eacc57d3c77fea047dadbcdee3/icons/mob/humans/onmob/uniform_0.dmi",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-INNERCLOTHING",
+        "directions": 4
+      },
+      {
+        "name": "inhand-left",
+        "directions": 4
+      },
+      {
+        "name": "inhand-right",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/USSS/command.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Original pixel art for the USSS collection, 2026. Created with OpenAI. Revised for RussianCM.",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-OUTERCLOTHING",
+        "directions": 4
+      },
+      {
+        "name": "inhand-left",
+        "directions": 4
+      },
+      {
+        "name": "inhand-right",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/USSS/concealed.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Original pixel art for the USSS collection, 2026. Created with OpenAI. Revised for RussianCM.",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-OUTERCLOTHING",
+        "directions": 4
+      },
+      {
+        "name": "inhand-left",
+        "directions": 4
+      },
+      {
+        "name": "inhand-right",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/USSS/detail.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Original pixel art for the USSS collection, 2026. Created with OpenAI. Revised for RussianCM.",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-OUTERCLOTHING",
+        "directions": 4
+      },
+      {
+        "name": "inhand-left",
+        "directions": 4
+      },
+      {
+        "name": "inhand-right",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/USSS/duty.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Original pixel art for the USSS collection, 2026. Created with OpenAI. Revised for RussianCM.",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-BELT",
+        "directions": 4
+      },
+      {
+        "name": "inhand-left",
+        "directions": 4
+      },
+      {
+        "name": "inhand-right",
+        "directions": 4
+      },
+      {
+        "name": "half"
+      },
+      {
+        "name": "full"
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/USSS/field.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Original pixel art for the USSS collection, 2026. Created with OpenAI. Revised for RussianCM.",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-OUTERCLOTHING",
+        "directions": 4
+      },
+      {
+        "name": "inhand-left",
+        "directions": 4
+      },
+      {
+        "name": "inhand-right",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/USSS/helmet.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Original pixel art for the USSS collection, 2026. Created with OpenAI. Revised for RussianCM. Fitted variant adapted from urban.rsi in RussianCM. Taken from cmss13 at https://github.com/cmss13-devs/cmss13/blob/06d35efb20e830eacc57d3c77fea047dadbcdee3/icons/mob/humans/onmob/head_1.dmi, https://github.com/cmss13-devs/cmss13/blob/a50253802b9d56391f7b857684e345119a207f43/icons/mob/humans/onmob/items_lefthand_0.dmi, https://github.com/cmss13-devs/cmss13/blob/a50253802b9d56391f7b857684e345119a207f43/icons/mob/humans/onmob/items_righthand_0.dmi, https://github.com/cmss13-devs/cmss13/blob/7d096e84864542952a2bb12487fd1327bd7e5bbb/icons/obj/items/clothing/cm_hats.dmi",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-HELMET",
+        "directions": 4
+      },
+      {
+        "name": "inhand-left",
+        "directions": 4
+      },
+      {
+        "name": "inhand-right",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/USSS/id.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Original pixel art for the USSS collection, 2026. Created with OpenAI. Revised for RussianCM.",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "default-inhand-left",
+        "directions": 4
+      },
+      {
+        "name": "default-inhand-right",
+        "directions": 4
+      },
+      {
+        "name": "equipped-IDCARD",
+        "directions": 4
+      },
+      {
+        "name": "agent"
+      },
+      {
+        "name": "advance"
+      },
+      {
+        "name": "catlead"
+      },
+      {
+        "name": "officer"
+      },
+      {
+        "name": "patrol"
+      },
+      {
+        "name": "cat"
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/USSS/jobs.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Original pixel art for the USSS collection, 2026. Created with OpenAI. Revised for RussianCM.",
+    "size": {
+      "x": 16,
+      "y": 16
+    },
+    "states": [
+      {
+        "name": "agent"
+      },
+      {
+        "name": "advance"
+      },
+      {
+        "name": "catlead"
+      },
+      {
+        "name": "officer"
+      },
+      {
+        "name": "patrol"
+      },
+      {
+        "name": "cat"
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/USSS/officer.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Original pixel art for the USSS collection, 2026. Created with OpenAI. Revised for RussianCM.",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-INNERCLOTHING",
+        "directions": 4
+      },
+      {
+        "name": "inhand-left",
+        "directions": 4
+      },
+      {
+        "name": "inhand-right",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/USSS/patrol.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Original pixel art for the USSS collection, 2026. Created with OpenAI. Revised for RussianCM. Fitted variant adapted from tsepa_police_vest.rsi in RussianCM. Taken from cmss13 at https://github.com/cmss13-devs/cmss13/blob/41b3798435ee57263bb67fa694ea944d6698c062/icons/mob/humans/onmob/clothing/suits/suits_by_faction/TWE.dmi, https://github.com/cmss13-devs/cmss13/blob/41b3798435ee57263bb67fa694ea944d6698c062/icons/obj/items/clothing/suits/suits_by_faction/TWE.dmi",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-OUTERCLOTHING",
+        "directions": 4
+      },
+      {
+        "name": "inhand-left",
+        "directions": 4
+      },
+      {
+        "name": "inhand-right",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/USSS/peaked.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Original pixel art for the USSS collection, 2026. Created with OpenAI. Revised for RussianCM.",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-HELMET",
+        "directions": 4
+      },
+      {
+        "name": "inhand-left",
+        "directions": 4
+      },
+      {
+        "name": "inhand-right",
+        "directions": 4
+      }
+    ]
+  },
+  "Content.CMU/Resources/Textures/CMU14/USSS/rig.rsi": {
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Original pixel art for the USSS collection, 2026. Created with OpenAI. Revised for RussianCM.",
+    "size": {
+      "x": 32,
+      "y": 32
+    },
+    "states": [
+      {
+        "name": "icon"
+      },
+      {
+        "name": "equipped-BELT",
+        "directions": 4
+      },
+      {
+        "name": "inhand-left",
+        "directions": 4
+      },
+      {
+        "name": "inhand-right",
+        "directions": 4
+      },
+      {
+        "name": "half"
+      },
+      {
+        "name": "full"
+      }
+    ]
+  }
+}

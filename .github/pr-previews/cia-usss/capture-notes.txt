@@ -1,0 +1,6 @@
+Captured December 31, 2026 using the local CM14 client renderer on a separate test map. 
+CIA top row: First Lieutenant, Captain, SAD commander. Bottom row: woodland, urban, desert SAD operators.
+USSS top row: Agent, Advance, CAT lead. Bottom row: Officer, Patrol, CAT operator.
+Full client UI and 1344x960 viewport captures are preserved. Showcase images are unscaled 544x320 crops at (400,224)-(944,544).
+Uniform test-map lighting was enabled and normal atmosphere supplied. No sprite compositing or retouching was performed. SSD indicators mark characters without a player.
+The screenshot helpers were local-only and removed from the compiled source before final verification. Sprite licensing and attribution remain in asset-credits.json and original RSI metadata.
